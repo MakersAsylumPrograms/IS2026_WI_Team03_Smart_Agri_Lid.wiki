@@ -50,4 +50,5 @@ ESP32 + Active Buzzer Module https://sendeyo.com/updownload/file/script/dbf6566d
 ESP32 + DHT22 module + 7-pin SPI OLED https://sendeyo.com/updownload/file/script/8db61e0f0e23245527ccdbe97100bd15.txt
 
 <img width="1090" height="1234" alt="image" src="https://github.com/user-attachments/assets/fbd8b4b6-98f3-42f5-8fd3-6e1b8a24778b" />
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/2b5c74a9-b8d7-41c2-b96d-6a459f414440" />
+<img width="1007" height="1019" alt="image" src="https://github.com/user-attachments/assets/a7c18eb9-8006-4678-8168-13bb2c56868c" />
+
