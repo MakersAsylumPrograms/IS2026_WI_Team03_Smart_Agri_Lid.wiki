@@ -1,1 +1,2 @@
-https://docs.google.com/spreadsheets/d/1CNJTrQVi7NdRu4yh4gvz-Z89uA2ObTcTJlYr-MbkgnE/edit?pli=1&gid=0#gid=0
+CIRCUIT DIAGRAM
+<img width="1504" height="702" alt="image" src="https://github.com/user-attachments/assets/ca77861c-dfd2-40f2-8b4e-67e6a2be9001" />
