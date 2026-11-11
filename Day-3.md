@@ -24,7 +24,7 @@ What worked
 
 Our main process went very smoothly.
 Teamwork and testing the components one by one.
-
+We also assembled all the parts together on a bread board ans saw how they work together 
 
 What failed / problems
 
@@ -51,4 +51,5 @@ ESP32 + DHT22 module + 7-pin SPI OLED https://sendeyo.com/updownload/file/script
 
 <img width="1090" height="1234" alt="image" src="https://github.com/user-attachments/assets/fbd8b4b6-98f3-42f5-8fd3-6e1b8a24778b" />
 <img width="1007" height="1019" alt="image" src="https://github.com/user-attachments/assets/a7c18eb9-8006-4678-8168-13bb2c56868c" />
+<img width="840" height="1024" alt="image" src="https://github.com/user-attachments/assets/0b548aa5-505d-4edd-9ceb-48b9d6ce07be" />
 
