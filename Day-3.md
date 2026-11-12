@@ -39,17 +39,17 @@ Finish the circuit and move towards the full prototype.
 
 TEST CODES
 
-RGB LED + Humidifier control https://sendeyo.com/updownload/file/script/4df5256d436f090d16c209fe21124916.txt
+RGB LED + Humidifier control https://sendeyo.com/updownload/file/script/d8a984e6eb5738ea8ca1ffa4c7a62fb5.pdf
 
 Humidifier only https://sendeyo.com/updownload/file/script/e8833442e239ffd5918e724b3ddd9ac5.pdf
 
-RGB LED only https://sendeyo.com/updownload/file/script/28a2f458ee3e16a179677cda37ad9e9b.txt
+RGB LED only https://sendeyo.com/updownload/file/script/cd8e1035f4d4e1b11e6e3e6bd9155d79.pdf
 
-ESP32 + Active Buzzer Module https://sendeyo.com/updownload/file/script/dbf6566d1956d1727c7fac7ffbac9639.txt
+ESP32 + Active Buzzer Module https://sendeyo.com/updownload/file/script/6822eb19d2cb3f3b08524287395699b2.pdf
 
-ESP32 + DHT22 module + 7-pin SPI OLED https://sendeyo.com/updownload/file/script/8db61e0f0e23245527ccdbe97100bd15.txt
+ESP32 + DHT22 module + 7-pin SPI OLED https://sendeyo.com/updownload/file/script/ad0c0c0d946f7ecdc751333cd021293a.pdf
 
-DHT22 + OLED + IMU test https://sendeyo.com/updownload/file/script/a03328c2b8ce4233cb860ea792cb73c8.txt
+DHT22 + OLED + IMU test https://sendeyo.com/updownload/file/script/73119275f678cbb7690c075d7ec1ea12.pdf
 
 <img width="1090" height="1234" alt="image" src="https://github.com/user-attachments/assets/fbd8b4b6-98f3-42f5-8fd3-6e1b8a24778b" />
 <img width="1007" height="1019" alt="image" src="https://github.com/user-attachments/assets/a7c18eb9-8006-4678-8168-13bb2c56868c" />
