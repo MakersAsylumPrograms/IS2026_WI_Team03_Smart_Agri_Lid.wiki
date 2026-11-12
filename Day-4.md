@@ -4,44 +4,51 @@ This is your daily notepad / diary.
 Make notes, add information, what did you learn today, what worked, what failed.  
 Add photos and videos.  
 ___
-Focus: Team work on Smart_AgriLid (testing, coding, assembly and casing design)
+Focus: Team work on Smart_AgriLid (testing, coding, assembly, dashboard and casing design)
 
 What I did today
 
 Tested the remaining components and wrote their code, including the humidifier and the relay voltage indicator.
 Assembled the parts.
 Built the full breadboard layout and display.
+Made a dashboard that simulates temperature, humidity and vibration, to test whether the system works.
+Listed the dimensions of every component.
 Brainstormed ideas, decided on the outer casing and designed our CAD model.
 
 What I learned
 
 Testing in stages: Testing and coding each component on its own first made it easier to see what worked before putting everything together.
-Protecting components: Components can be damaged easily. Before powering up, check the wiring and the voltage each part needs. Parts like the humidifier and relay need to be connected correctly and get the right voltage.
+Battery polarity: Connecting a battery the wrong way round can destroy a component instantly. We fried one by connecting the positive side of the battery to the negative instead of positive to positive and negative to negative. Always check polarity before connecting power.
+Voltage and wiring: Parts like the humidifier and relay need to be connected correctly and get the right voltage.
+Simulated testing: The dashboard let us simulate temperature, humidity and vibration values, so we could test how the system responds without needing real conditions.
 Problem-solving: When a part fails and no replacement is easy to find, keep searching and keep the rest of the work moving.
 Putting it together: Laying out the whole circuit on the breadboard showed how all the parts connect, and how the display fits in with the rest of the system.
-Designing the casing: The CAD model of the casing has to match the real size of every component. Accurate dimensions are needed so everything fits.
-Finding specifications: Some websites don’t list a component’s specifications, so we had to find some of them manually. Measuring the parts ourselves was one way to get the dimensions we needed.
+Designing the casing: The CAD model has to match the real size of every component so everything fits. Listing the dimensions of each component gave us the measurements we needed for the design.
+Finding specifications: Some websites don’t list a component’s specifications, so we had to find some of them manually.
 
 What worked
 
 Tested the humidifier and the relay voltage indicator and wrote their code.
 Assembled the parts.
 Completed the full breadboard layout and the display.
+Made the dashboard to simulate temperature, humidity and vibration.
+Listed the dimensions of all the components.
 Found a replacement for the damaged component and continued working.
 Ideated, decided on the outer casing and designed our CAD model.
 
 What failed / problems
 
-We fried one of our components.
+We fried one of our components because we connected the battery with reversed polarity (positive to negative).
 At first we could not find a replacement for it, but we finally found one and carried on.
 Some component specifications were not available on the websites, so we had to find them manually, which slowed down the CAD design.
+
 
 Next steps
 
 Test the replacement component and make sure it works with the rest of the circuit.
-Test the full system together and fix any remaining glitches in the code.
-Finish and check the CAD model of the casing against the real component sizes.
-Check the voltage and wiring carefully before powering anything up.
+Test the full system together using the dashboard and fix any remaining glitches in the code.
+Finish and check the CAD model of the casing against the listed component dimensions.
+Double-check battery polarity and wiring before powering anything up.
 
 TEST CODES AND PICTURES: 
 
@@ -59,5 +66,6 @@ We made the full bread board display and assembled it
 
 <img width="3260" height="2757" alt="image" src="https://github.com/user-attachments/assets/c63ba627-9c00-4472-bc85-4e5423783270" />
 
-
+THE LIST OF COMPONENTS AND THEIR MEASUREMENTS
+https://docs.google.com/spreadsheets/d/1nIDUoh8uRTpo0Hgv6aVJOckS_jrGkZMDENbCo-ps4xA/edit?usp=sharing
 
