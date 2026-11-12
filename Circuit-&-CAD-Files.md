@@ -1,10 +1,7 @@
 ## 🔗 Block and Circuit Diagram
 
-> _Add your circuit diagram and system architecture here._  
-> _Add the URL of the page created in CirkitDesigner or other similar tool that was used to generate the circuit diagram._  
-> _Upload your image in the repo (SVG and PNG) and embed it:_  
-Circuit Diagram 
-<img width="1600" height="820" alt="image" src="https://github.com/user-attachments/assets/f39fdd6b-e9e2-4d13-8fa9-bcb93ede98b7" />
+ 
+<img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/ae54ec51-7e12-422f-9c84-d89cc02354a2" />
 
 ---
 
