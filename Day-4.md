@@ -50,6 +50,9 @@ Test the full system together using the dashboard and fix any remaining glitches
 Finish and check the CAD model of the casing against the listed component dimensions.
 Double-check battery polarity and wiring before powering anything up.
 
+LIST OF COMPONENTS AND THEIR PICTURES
+https://docs.google.com/spreadsheets/d/1nIDUoh8uRTpo0Hgv6aVJOckS_jrGkZMDENbCo-ps4xA/edit?usp=sharing
+
 TEST CODES AND PICTURES: 
 
 Humidity component code https://sendeyo.com/updownload/file/script/f82fd324eddf1e87e0f122d95eedbdbd.pdf
@@ -65,7 +68,4 @@ https://github.com/user-attachments/assets/a02162ff-ef46-4131-b6cd-b26ba4de0280
 We made the full bread board display and assembled it 
 
 <img width="3260" height="2757" alt="image" src="https://github.com/user-attachments/assets/c63ba627-9c00-4472-bc85-4e5423783270" />
-
-THE LIST OF COMPONENTS AND THEIR MEASUREMENTS
-https://docs.google.com/spreadsheets/d/1nIDUoh8uRTpo0Hgv6aVJOckS_jrGkZMDENbCo-ps4xA/edit?usp=sharing
 
