@@ -13,3 +13,7 @@ FreshGuard Lid - relay voltage indicator (ESP32) https://sendeyo.com/updownload/
 https://github.com/user-attachments/assets/a02162ff-ef46-4131-b6cd-b26ba4de0280
 
 <img width="900" height="1600" alt="WhatsApp Image 2026-11-12 at 13 11 18" src="https://github.com/user-attachments/assets/2384bbb6-a5ab-477a-a8bb-6be02d029353" />
+
+We made the full bread board display and assembled it 
+<img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/76e2a7bf-1353-4bae-89ac-30f70b74a9d5" />
+
