@@ -54,6 +54,10 @@ FINAL CODE
 
 https://sendeyo.com/updownload/file/script/f990edad3908fb51a1e65a81cdd60fa8.pdf
 
+DASH BOARD WE MADE FOR SIMULATION
+
+https://sendeyo.com/updownload/file/script/d3a22b8d56a872b3f3cca8f402f7ec8f.pdf
+
 CAD ROUGH MODEL
 
 https://kommodo.ai/i/x6mRAiV7iEGkJsWz3AxG
@@ -83,4 +87,6 @@ https://github.com/user-attachments/assets/a02162ff-ef46-4131-b6cd-b26ba4de0280
 We made the full bread board display and assembled it 
 
 <img width="3260" height="2757" alt="image" src="https://github.com/user-attachments/assets/c63ba627-9c00-4472-bc85-4e5423783270" />
+<img width="3960" height="3308" alt="smart_agrilid_breadboard_full_v2-12-11-2026" src="https://github.com/user-attachments/assets/892bab88-4e8d-4f5c-8fda-6ca48c407640" />
+
 
