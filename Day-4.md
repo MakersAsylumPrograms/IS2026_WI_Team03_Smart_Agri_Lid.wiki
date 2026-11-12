@@ -4,6 +4,47 @@ This is your daily notepad / diary.
 Make notes, add information, what did you learn today, what worked, what failed.  
 Add photos and videos.  
 ___
+Focus: Team work on Smart_AgriLid (testing, coding, assembly and casing design)
+
+What I did today
+
+Tested the remaining components and wrote their code, including the humidifier and the relay voltage indicator.
+Assembled the parts.
+Built the full breadboard layout and display.
+Brainstormed ideas, decided on the outer casing and designed our CAD model.
+
+What I learned
+
+Testing in stages: Testing and coding each component on its own first made it easier to see what worked before putting everything together.
+Protecting components: Components can be damaged easily. Before powering up, check the wiring and the voltage each part needs. Parts like the humidifier and relay need to be connected correctly and get the right voltage.
+Problem-solving: When a part fails and no replacement is easy to find, keep searching and keep the rest of the work moving.
+Putting it together: Laying out the whole circuit on the breadboard showed how all the parts connect, and how the display fits in with the rest of the system.
+Designing the casing: The CAD model of the casing has to match the real size of every component. Accurate dimensions are needed so everything fits.
+Finding specifications: Some websites don’t list a component’s specifications, so we had to find some of them manually. Measuring the parts ourselves was one way to get the dimensions we needed.
+
+What worked
+
+Tested the humidifier and the relay voltage indicator and wrote their code.
+Assembled the parts.
+Completed the full breadboard layout and the display.
+Found a replacement for the damaged component and continued working.
+Ideated, decided on the outer casing and designed our CAD model.
+
+What failed / problems
+
+We fried one of our components.
+At first we could not find a replacement for it, but we finally found one and carried on.
+Some component specifications were not available on the websites, so we had to find them manually, which slowed down the CAD design.
+
+Next steps
+
+Test the replacement component and make sure it works with the rest of the circuit.
+Test the full system together and fix any remaining glitches in the code.
+Finish and check the CAD model of the casing against the real component sizes.
+Check the voltage and wiring carefully before powering anything up.
+
+TEST CODES AND PICTURES: 
+
 Humidity component code https://sendeyo.com/updownload/file/script/f82fd324eddf1e87e0f122d95eedbdbd.pdf
 
 https://github.com/user-attachments/assets/8a534ada-c8fc-4a70-8e69-f4a7507afdc5
@@ -16,6 +57,7 @@ https://github.com/user-attachments/assets/a02162ff-ef46-4131-b6cd-b26ba4de0280
 
 We made the full bread board display and assembled it 
 
-<img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/211d6a1e-82d4-4ca2-84dc-cf80fc9289d3" />
+<img width="3260" height="2757" alt="image" src="https://github.com/user-attachments/assets/c63ba627-9c00-4472-bc85-4e5423783270" />
+
 
 
