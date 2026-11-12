@@ -4,22 +4,36 @@ This is your daily notepad / diary.
 Make notes, add information, what did you learn today, what worked, what failed.  
 Add photos and videos.  
 
-# DAY 1 – Daily Diary
+Focus: Workshop day (woodworking and soldering)
 
-### What I Learned
-Today, we learned several practical woodworking and fabrication techniques, particularly related to wood moulding. We were introduced to different tools used for cutting, shaping, and working with wood, understanding their individual functions and applications. We also learned the basics of soldering and successfully assembled our own **Blinky Badge**, gaining hands-on experience with basic electronics.
+What I did today
 
-### What Worked
-- Successfully learned to operate several woodworking tools.
-- Understood the different purposes and applications of various cutting tools.
-- Successfully completed the soldering activity and assembled the Blinky Badge.
-- Gained practical experience working with both wood and electronic components.
+Learned practical woodworking and fabrication techniques, especially wood moulding.
+Was introduced to the different tools used for cutting, shaping and working with wood.
+Learned the basics of soldering.
+Assembled my own Blinky Badge.
 
-### What Didn't Work
-- Initially, we struggled to cut the wood accurately and achieve the desired dimensions.
-- We were unfamiliar with the correct tools and their specific applications, which affected our initial progress.
+What I learned
 
-### Key Takeaway
-The day helped us understand the importance of selecting the right tool for each task. We learned through trial and error that precision, proper tool handling, and understanding the manufacturing process are essential for achieving good results.
+Woodworking tools: Each tool has its own function and application, and I learned what each one is used for.
+Soldering: I got hands-on experience with basic electronics by soldering and assembling the Blinky Badge.
+Key takeaway: Choosing the right tool for each task is very important. Through trial and error, I learned that precision, proper tool handling and understanding the manufacturing process are essential for good results.
+
+What worked
+
+Learned to operate several woodworking tools.
+Understood the different purposes of various cutting tools.
+Completed the soldering activity and assembled the Blinky Badge.
+Gained practical experience working with both wood and electronic components.
+
+What failed / problems
+
+At first, we struggled to cut the wood accurately and reach the dimensions we wanted.
+We were unfamiliar with the correct tools and their specific uses, which slowed our early progress.
+
+Next steps
+
+Keep practising with the woodworking tools to improve accuracy.
+Apply what I learned about tool selection and precision to the next workshop tasks.
 ___
 [IMG_0225.pdf](https://github.com/user-attachments/files/34578145/IMG_0225.pdf)
