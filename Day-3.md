@@ -47,7 +47,7 @@ RGB LED only https://sendeyo.com/updownload/file/script/28a2f458ee3e16a179677cda
 
 ESP32 + Active Buzzer Module https://sendeyo.com/updownload/file/script/dbf6566d1956d1727c7fac7ffbac9639.txt
 
-ESP32 + DHT22 module + 7-pin SPI OLED https://sendeyo.com/updownload/file/script/8db61e0f0e23245527ccdbe97100bd15.txt
+ESP32+DHT22 module+7-pin SPI OLED https://sendeyo.com/updownload/file/script/8db61e0f0e23245527ccdbe97100bd15.txt
 
 DHT22 + OLED + IMU test https://sendeyo.com/updownload/file/script/a03328c2b8ce4233cb860ea792cb73c8.txt
 
