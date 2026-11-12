@@ -41,7 +41,7 @@ TEST CODES
 
 RGB LED + Humidifier control https://sendeyo.com/updownload/file/script/4df5256d436f090d16c209fe21124916.txt
 
-Humidifier only https://sendeyo.com/updownload/file/script/590699fd3538d5f20af73e4692566375.txt
+Humidifier only https://sendeyo.com/updownload/file/script/e8833442e239ffd5918e724b3ddd9ac5.pdf
 
 RGB LED only https://sendeyo.com/updownload/file/script/28a2f458ee3e16a179677cda37ad9e9b.txt
 
