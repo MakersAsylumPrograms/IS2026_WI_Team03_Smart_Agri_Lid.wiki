@@ -52,7 +52,7 @@ Double-check battery polarity and wiring before powering anything up.
 
 CAD ROUGH MODEL
 https://kommodo.ai/i/x6mRAiV7iEGkJsWz3AxG
-https://kommodo.ai/i/zuaW7ACJhGoduMOxMIMn
+    https://kommodo.ai/i/zuaW7ACJhGoduMOxMIMn
 
 LIST OF COMPONENTS AND THEIR PICTURES
 https://docs.google.com/spreadsheets/d/1nIDUoh8uRTpo0Hgv6aVJOckS_jrGkZMDENbCo-ps4xA/edit?usp=sharing
