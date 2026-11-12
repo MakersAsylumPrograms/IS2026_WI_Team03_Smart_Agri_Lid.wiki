@@ -50,6 +50,10 @@ Test the full system together using the dashboard and fix any remaining glitches
 Finish and check the CAD model of the casing against the listed component dimensions.
 Double-check battery polarity and wiring before powering anything up.
 
+FINAL CODE  
+
+https://sendeyo.com/updownload/file/script/f990edad3908fb51a1e65a81cdd60fa8.pdf
+
 CAD ROUGH MODEL
 
 https://kommodo.ai/i/x6mRAiV7iEGkJsWz3AxG
