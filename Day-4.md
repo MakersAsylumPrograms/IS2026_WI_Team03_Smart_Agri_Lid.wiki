@@ -51,19 +51,26 @@ Finish and check the CAD model of the casing against the listed component dimens
 Double-check battery polarity and wiring before powering anything up.
 
 CAD ROUGH MODEL
+
 https://kommodo.ai/i/x6mRAiV7iEGkJsWz3AxG
-    https://kommodo.ai/i/zuaW7ACJhGoduMOxMIMn
+
+https://kommodo.ai/i/zuaW7ACJhGoduMOxMIMn
 
 LIST OF COMPONENTS AND THEIR PICTURES
+
 https://docs.google.com/spreadsheets/d/1nIDUoh8uRTpo0Hgv6aVJOckS_jrGkZMDENbCo-ps4xA/edit?usp=sharing
 
 TEST CODES AND PICTURES: 
 
-Humidity component code https://sendeyo.com/updownload/file/script/f82fd324eddf1e87e0f122d95eedbdbd.pdf
+Humidity component code
+
+ https://sendeyo.com/updownload/file/script/f82fd324eddf1e87e0f122d95eedbdbd.pdf
 
 https://github.com/user-attachments/assets/8a534ada-c8fc-4a70-8e69-f4a7507afdc5
 
-FreshGuard Lid - relay voltage indicator (ESP32) https://sendeyo.com/updownload/file/script/0b5d7d87792c8bf522c472014ff8c24b.pdf
+FreshGuard Lid - relay voltage indicator (ESP32)
+
+ https://sendeyo.com/updownload/file/script/0b5d7d87792c8bf522c472014ff8c24b.pdf
 
 https://github.com/user-attachments/assets/a02162ff-ef46-4131-b6cd-b26ba4de0280
 
