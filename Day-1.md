@@ -36,4 +36,5 @@ Next steps
 Keep practising with the woodworking tools to improve accuracy.
 Apply what I learned about tool selection and precision to the next workshop tasks.
 ___
-[IMG_0225.pdf](https://github.com/user-attachments/files/34578145/IMG_0225.pdf)
+
+/Users/veerharivallabhdas/Downloads/IMG_0225.pdf
