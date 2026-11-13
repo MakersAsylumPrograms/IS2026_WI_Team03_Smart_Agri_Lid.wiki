@@ -42,7 +42,7 @@ Use what we learned about storytelling to plan our project presentation.
 
 
 
-ROUGH LASERCUTTING DESIGN AND SOLDERING
+ROUGH LASERCUTTING DESIGN AND SOLDERING PICTURES 
 
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/5a691ba9-4626-4c5c-8cff-d7182ac01b93" />
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/7f1fc16f-f89b-4828-8eef-ef0aed61618d" />
