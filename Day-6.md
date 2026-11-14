@@ -1,3 +1,38 @@
+
+Focus: Team work on Smart_AgriLid (presentation and CAD refinement)
+
+What I did today
+
+Finished our presentations.
+Worked on the CAD model, refining the dimensions and making it more precise.
+Got help from a teammate with the laser cutting part of the casing.
+
+What I learned
+
+CAD precision: Small errors in dimensions add up and stop parts fitting together, so every measurement has to be checked against the real component sizes.
+Learning from teammates: We found the CAD work hard because we were still building our skills. A teammate who was more experienced helped us and made the laser cutting part, and watching how they did it helped us learn.
+Skill building: Working on the laser cutting design is helping us hone our skills for the next projects.
+Presenting: Finishing the presentation made us practise explaining our project clearly, from the story to the struggles and features.
+
+What worked
+
+Finished our presentations.
+Refined the CAD model and made the dimensions more precise.
+Teamwork: a teammate helped us through the parts we found difficult, and the laser cutting part got made.
+
+What failed / problems
+
+We faced issues with the CAD because we were not yet confident with it.
+
+
+Next steps
+
+Laser cut the casing and check that every component fits.
+Fit the soldered circuit, OLED and water dispenser into the casing.
+Test the whole system together.
+Practise the presentation as a team with a timer.
+
+
 CAD IMAGES FOR LASER CUTTING
 
 
