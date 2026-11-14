@@ -1,6 +1,7 @@
-## DAY 6
+CAD IMAGES FOR LASER CUTTING
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+
+<img width="1066" height="776" alt="image" src="https://github.com/user-attachments/assets/d3e2efb0-7640-4e2c-9db6-8021a9ec44dc" />
+<img width="1070" height="650" alt="image" src="https://github.com/user-attachments/assets/06edce0d-4974-465a-ba56-a57c5e10cca3" />
+<img width="1062" height="688" alt="image" src="https://github.com/user-attachments/assets/9a3fe288-3678-411a-89e3-503d6381598b" />
+<img width="1086" height="780" alt="image" src="https://github.com/user-attachments/assets/4d80ad07-3656-482d-bc5d-36816f22b483" />
