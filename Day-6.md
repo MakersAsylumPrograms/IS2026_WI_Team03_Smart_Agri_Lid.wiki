@@ -33,8 +33,10 @@ Test the whole system together.
 Practise the presentation as a team with a timer.
 
 
-CAD IMAGES FOR LASER CUTTING
+CAD IMAGES AND LASER CUTTING PICTURES
 
+
+<img width="1107" height="798" alt="Screenshot 2026-11-14 at 5 17 39 PM" src="https://github.com/user-attachments/assets/0d73beff-71e2-47c5-9d9d-0fbb6b51c16f" />
 
 <img width="1066" height="776" alt="image" src="https://github.com/user-attachments/assets/d3e2efb0-7640-4e2c-9db6-8021a9ec44dc" />
 <img width="1070" height="650" alt="image" src="https://github.com/user-attachments/assets/06edce0d-4974-465a-ba56-a57c5e10cca3" />
