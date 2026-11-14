@@ -12,6 +12,8 @@ https://app.cirkitdesigner.com/project/c140db28-a4d7-412a-ae3e-52dd0b40189c
 
 ## 🧩 CAD Files
 
+https://getshared.com/d/wxT1PDgD
+
 <img width="1107" height="798" alt="Screenshot 2026-11-14 at 5 17 39 PM" src="https://github.com/user-attachments/assets/17d3d9b9-37f2-464b-a3da-58ee4b1fbcea" />
 
 <img width="1066" height="776" alt="image" src="https://github.com/user-attachments/assets/d3e2efb0-7640-4e2c-9db6-8021a9ec44dc" />
