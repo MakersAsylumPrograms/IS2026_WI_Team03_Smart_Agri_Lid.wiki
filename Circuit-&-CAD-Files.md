@@ -12,7 +12,7 @@ https://app.cirkitdesigner.com/project/c140db28-a4d7-412a-ae3e-52dd0b40189c
 
 ## 🧩 CAD Files
 
-> _Include links to your 3D designs or mechanical models_  
-> _Add the source CAD files - Fusion360, FreeCAD etc._  
-> _Example: `/CAD/cad-model_01.stl`_  
----
+<img width="1066" height="776" alt="image" src="https://github.com/user-attachments/assets/d3e2efb0-7640-4e2c-9db6-8021a9ec44dc" />
+<img width="1070" height="650" alt="image" src="https://github.com/user-attachments/assets/06edce0d-4974-465a-ba56-a57c5e10cca3" />
+<img width="1062" height="688" alt="image" src="https://github.com/user-attachments/assets/9a3fe288-3678-411a-89e3-503d6381598b" />
+<img width="1086" height="780" alt="image" src="https://github.com/user-attachments/assets/4d80ad07-3656-482d-bc5d-36816f22b483" />
