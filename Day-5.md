@@ -41,8 +41,11 @@ Laser cut the casing and fit the circuit and water dispenser inside.
 Use what we learned about storytelling to plan our project presentation.
 
 
+CIRCUIT PICTURE
 
-ROUGH LASERCUTTING DESIGN AND SOLDERING PICTURES 
+<img width="610" height="1280" alt="image" src="https://github.com/user-attachments/assets/bb54b34e-b608-4b48-b3d7-d85a1abf4084" />
+
+LASER CUTTING AND CAD PICTURES
 
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/5a691ba9-4626-4c5c-8cff-d7182ac01b93" />
 <img width="768" height="1024" alt="image" src="https://github.com/user-attachments/assets/7f1fc16f-f89b-4828-8eef-ef0aed61618d" />
