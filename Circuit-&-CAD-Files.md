@@ -15,6 +15,9 @@ https://app.cirkitdesigner.com/project/c140db28-a4d7-412a-ae3e-52dd0b40189c
 
 LASER CUTTING LINK 
 
+code
+Team3_Smart_AgriLid_v7-15-11-2026
+
 https://getshared.com/d/wxT1PDgD
 
 https://github.com/veerdh55-sketch/Smart-AgriLid/blob/main/Smart_AgriLid_Lid_v11.dxf
